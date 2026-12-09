@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Meteo Žemėlapis</string>
+    <string name="auth_title">Prisijungimas</string>
+    <string name="auth_subtitle">Prisijunkite, kad galėtumėte pasiekti Meteo.lt duomenis</string>
+    <string name="email_hint">El. paštas</string>
+    <string name="password_hint">Slaptažodis</string>
+    <string name="login_button">Prisijungti</string>
+    <string name="register_button">Registruotis</string>
+    <string name="logout_button">Atsijungti</string>
+    <string name="refresh_button">Atnaujinti</string>
+    <string name="search_hint">Ieškoti vietovės…</string>
+    <string name="all_municipalities">Visos savivaldybės</string>
+    <string name="loading_places">Kraunamos vietovės iš Meteo.lt…</string>
+    <string name="loading_forecast">Kraunama prognozė…</string>
+    <string name="loaded_from_cache">Rodomi lokaliai išsaugoti duomenys</string>
+    <string name="firebase_missing_config">Nerastas google-services.json failas. Pridėkite jį į app/ aplanką ir paleiskite iš naujo.</string>
+</resources>
